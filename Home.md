@@ -1,5 +1,3 @@
-WWA Wing PE の仕様をまとめるページ
-
 このWikiは WWA Wing PEの仕様についてまとめています。
 
 - WWA Wingに関する仕様は [WWA Wing本家のリポジトリのWiki](https://github.com/WWAWing/WWAWing/wiki)
