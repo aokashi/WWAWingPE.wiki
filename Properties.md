@@ -77,7 +77,7 @@ anim_circle=Distance,Degree
 
 ## anim_zoom
 ```
-zoom=W,H
+anim_zoom=W,H
 ```
 サイズの横幅Wと縦幅Hを1フレーム時間の分だけピクセル単位で上げます。
 
