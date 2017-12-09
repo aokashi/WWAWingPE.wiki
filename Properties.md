@@ -38,6 +38,12 @@ clip=Width,Height
 
 例えばWWAのイメージ画像で左上3×3マスのフレーム部分の左上をイメージに指定し、かつ `clip=3,3` と指定した場合はフレーム部分全体が表示されるようになります。
 
+## angle
+```
+angle=Degree
+```
+イメージをDegreeの角度の分回転します。
+
 ## next
 ```
 next=Parts(,Type)
@@ -88,6 +94,12 @@ anim_zoom=W,H
 
 値はマイナスで指定することができ、この場合は縮小します。
 
+## anim_rotate
+```
+anim_rotate=Degree
+```
+イメージの角度を1フレーム時間の分だけ上げます。
+
 # 加速
 アニメーションと対応する形で加速も利用できます。
 
@@ -95,6 +107,7 @@ anim_zoom=W,H
 accel_straight=X,Y
 accel_circle=Distance,Degree
 accel_zoom=W,H
+accel_rotate=Degree
 ```
 
 指定した値は、1フレーム時間の分だけ速さを上げます。
