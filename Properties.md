@@ -50,9 +50,11 @@ angle=Degree
 
 ## repeat
 ```
-repeat=W,H
+repeat=W,H(,IntervalX,IntervalY)
 ```
 イメージを横にW、縦にHの分だけ繰り返し表示します。
+
+IntervalX と IntervalY を指定すると、指定した分間隔を空けることができます。
 
 ## fill
 ```
