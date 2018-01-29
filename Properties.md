@@ -127,7 +127,7 @@ fade_out=Value
 
 ## text
 ```
-text=String(,Align, VerticalAlign)
+text=String(,Align, BaseLine)
 ```
 Stringの文字を描画します。パーツが指定した画像は、背景となって表示します。
 
@@ -139,7 +139,12 @@ Stringの文字を描画します。パーツが指定した画像は、背景�
 
 canvasのプロパティではそれぞれ start, center, end と指定されます。右から左へ描画する文字を利用する場合は逆の方向に文字が描画されます。
 
-VerticalAlignを指定すると、縦方向にも描画位置を替えられますが、ピクセル単位の調整になります。
+BaseLine を指定すると、縦方向にも描画位置を替えられます。
+
+- 0: 上端(規定)
+- 1: 中央
+- 2: ベースライン
+- 3: 下端
 
 ## text_var
 ```
