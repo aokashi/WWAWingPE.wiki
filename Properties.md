@@ -156,9 +156,14 @@ text_var=number
 
 ## font
 ```
-font=Size,Family
+font=Size(,Weight,Style,Family)
 ```
-フォントの大きさ(Size)やフォントの種類(Family)を指定します。指定したフォントの種類が見つからない場合は既定のフォントが設定されいます。
+フォントの大きさ(Size)や太さ(Weight)、斜体(Style)、フォントの種類(Family)を指定します。
+
+- Size はピクセル単位で指定します。
+- Weight は 0 で通常、 1 で太字になります。
+- Style は 0 で通常、 1 で斜体(イタリック体)になります。
+- Family はフォント名を指定します。指定したフォントの種類が見つからない場合は既定のフォントが設定されいます。
 
 ## color
 ```
