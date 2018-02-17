@@ -21,7 +21,7 @@ time=Time(,Next)
 
 Nextを指定するとプロパティを指定した別の物体パーツに引き継ぐことができます。
 
-## map
+## next
 ```
 next=Parts(,Type)
 ```
