@@ -78,9 +78,11 @@ anim_straight=X,Y
 
 ## anim_circle
 ```
-anim_circle=Distance,Degree
+anim_circle=Distance,Degree(,Angle)
 ```
 `pos` の位置を中心に、 Distance の距離をピクセル単位で空けて、1フレーム時間に Degree の角度の分移動します。
+
+Angleを指定すると、最初の角度を指定することができます。
 
 ## anim_zoom
 ```
