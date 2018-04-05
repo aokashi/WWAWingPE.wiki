@@ -106,9 +106,9 @@ anim_rotate=Degree
 
 ## anim_fade
 ```
-anim_fade=value
+anim_fade=Value
 ```
-イメージの透明度を1フレームの時間分 value だけ上げます。
+イメージの透明度を1フレームの時間分 Value だけ上げます。
 
 # 加速
 アニメーションと対応する形で加速も利用できます。
@@ -118,6 +118,7 @@ accel_straight=X,Y
 accel_circle=Distance,Degree
 accel_zoom=W,H
 accel_rotate=Degree
+accel_fade=Value
 ```
 
 指定した値は、1フレーム時間の分だけ速さを上げます。
