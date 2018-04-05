@@ -53,13 +53,19 @@ angle=Degree
 
 ## repeat
 ```
-repeat=W,H(,IntervalX,IntervalY)
+repeat=W,H(,Fill)
 ```
 イメージを横にW、縦にHの分だけ繰り返し表示します。
 
-IntervalX と IntervalY を指定すると、指定した分間隔を空けることができます。
+Fill に 1 を指定すると、イメージを敷き詰めることが出来ます。この場合、WとHは敷き詰めたイメージをずらす役割に使います。
 
-- イメージを敷き詰める場合は `repeat=11,11` と指定します(現時点では分かりづらいので別の方法を検討中です)。
+## interval
+```
+interval=W,H(,ShiftW,ShiftH)
+```
+repeat で指定したイメージの間隔を指定します。
+
+ShiftW に横幅、 ShiftH に縦幅を指定すると、間隔をずらすことが出来ます。
 
 ## opacity
 ```
