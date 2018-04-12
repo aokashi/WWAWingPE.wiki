@@ -11,7 +11,8 @@ pos=X,Y(,Origin)
 表示するX座標とY座標(ピクセル単位)を指定します。Originは表示する位置の始点を指定します。
 
 - 0: 左上
-- 1: 中央
+- 1: プレイヤー
+- 2: 呼び出し元のパーツの位置
 
 ## time
 ```
@@ -41,7 +42,7 @@ next=Picture1(,ID1,Picture2,ID2, ...)
 ```
 ピクチャの表示終了後、次のピクチャを表示します。PictureNでピクチャの物体パーツ番号、IDNでIDを指定します。
 
-ID1は省略すると現在表示しているピクチャのIDを使用します。
+ID1は省略すると現在表示しているピクチャのIDを使用します。また、+と-で現在表示しているピクチャのIDからの相対指定をすることもできます。
 
 ## size
 ```
@@ -96,9 +97,9 @@ anim_straight=X,Y
 
 ## anim_circle
 ```
-anim_circle=Distance,Degree(,Angle)
+anim_circle=DistanceX,DistanceY,Degree(,Angle)
 ```
-`pos` の位置を中心に、 Distance の距離をピクセル単位で空けて、1フレーム時間に Degree の角度の分移動します。
+`pos` の位置を中心に、 DistanceX と DistanceY の距離をピクセル単位で空けて、1フレーム時間に Degree の角度の分移動します。
 
 Angleを指定すると、最初の角度を指定することができます。
 
@@ -109,6 +110,8 @@ anim_zoom=W,H
 サイズの横幅Wと縦幅Hを1フレーム時間の分だけピクセル単位で上げます。
 
 値はマイナスで指定することができ、この場合は縮小します。
+
+拡大縮小の起点はイメージの中央になります。
 
 ## anim_rotate
 ```
